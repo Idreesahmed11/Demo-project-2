@@ -1,0 +1,74 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  background:#87ceeb; /* sky color */
+  overflow:hidden;
+  
+}
+.scene{
+  position:relative;
+  height:100vh;
+  width:100%;
+}
+
+/* Road background image */
+.road{
+  
+  position:absolute;
+  bottom:px;
+  width:100%;
+  height:100vh;
+  background:url() repeat-x; /* apni road image */
+  background-size:cover;
+}
+
+.road img{
+  width: 1400px;
+  height: 100px;
+  margin-top: 500px;
+}
+
+/* Car body */
+.car{
+  position:absolute;
+  bottom:16vh;
+  right:-40vw; /* start off-screen */
+  animation: drive 5s linear infinite; move across
+  
+  
+}
+.car-body{
+  width:400px; /* adjust size */
+  
+  
+}
+
+/* Tyres */
+.tyre{
+  position:absolute;
+  width:95px;
+  animation: spin 0.7s linear infinite;
+  
+}
+.tyre-right{
+  bottom:-0px;
+  left:270px;
+}
+.tyre-left{
+  bottom:-0px;
+  left:30px;
+}
+
+/* Tyre rotation */
+@keyframes spin{
+  to{ transform:rotate(360deg); }
+}
+
+/* Car movement */
+@keyframes drive{
+  from{ left:-40vw; }
+  to{ left:110vw; }
+}
